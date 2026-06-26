@@ -1,0 +1,8 @@
+{
+  "name": "U&I Volunteer Icebreaker Game",
+  "description": "A stable, mobile-friendly interactive icebreaker grid game for U&I volunteers and event moderators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
